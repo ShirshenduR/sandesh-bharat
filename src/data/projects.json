@@ -1,0 +1,583 @@
+[
+ {
+  "position": 1,
+  "name": "Mahant Yogi Adityanath Jee (C.M. Uttar Pradesh)",
+  "url": "https://yogiadityanath.in/",
+  "image": "/images/work/001.webp",
+  "category": "public"
+ },
+ {
+  "position": 2,
+  "name": "Shri Guru Gorakhnath Mandir Gorakhpur",
+  "url": "https://www.gorakhnathmandir.in/",
+  "image": "/images/work/002.webp",
+  "category": "public"
+ },
+ {
+  "position": 3,
+  "name": "Blog of Mahant Yogi Adityanath ji Maharaj",
+  "url": "http://blog.yogiadityanath.in/",
+  "image": "/images/work/003.webp",
+  "category": "public"
+ },
+ {
+  "position": 4,
+  "name": "Mahayogi Gorakhnath University Gorakhpur",
+  "url": "https://mgug.ac.in/",
+  "image": "/images/work/004.webp",
+  "category": "higher"
+ },
+ {
+  "position": 5,
+  "name": "Madan Mohan Malaviya University of Technology",
+  "url": "http://mmmut.ac.in/",
+  "image": "/images/work/005.webp",
+  "category": "higher"
+ },
+ {
+  "position": 6,
+  "name": "Baba Raghav Das Medical College, Gorakhpur",
+  "url": "http://brdmc.ac.in/",
+  "image": "/images/work/006.webp",
+  "category": "higher"
+ },
+ {
+  "position": 7,
+  "name": "Dr. Rammanohar Lohia Avadh University Ayodhya, Uttar Pradesh",
+  "url": "http://www.rmlau.ac.in/new/index.aspx",
+  "image": "/images/work/007.webp",
+  "category": "higher"
+ },
+ {
+  "position": 8,
+  "name": "Guru Gorakshanath Institute of Medical Sciences",
+  "url": "http://ayurveda.mgug.ac.in/index.aspx",
+  "image": "/images/work/008.webp",
+  "category": "higher"
+ },
+ {
+  "position": 9,
+  "name": "Saraswati Vidya Mandir Arya Nagar (North) Gorakhpur",
+  "url": "http://www.vidyamandir.edu.in/",
+  "image": "/images/work/009.webp",
+  "category": "school"
+ },
+ {
+  "position": 10,
+  "name": "KIPM-Technical Campus GIDA, Gorakhpur",
+  "url": "http://www.kipm.edu.in/",
+  "image": "/images/work/010.webp",
+  "category": "higher"
+ },
+ {
+  "position": 11,
+  "name": "RAJKIYA ENGINEERING COLLEGE BIJNOR",
+  "url": "http://recb.ac.in/",
+  "image": "/images/work/011.webp",
+  "category": "higher"
+ },
+ {
+  "position": 12,
+  "name": "Digvijai Nath Post Graduate College, Gorakhpur",
+  "url": "https://dnpgcollege.edu.in/",
+  "image": "/images/work/012.webp",
+  "category": "higher"
+ },
+ {
+  "position": 13,
+  "name": "Acharya Narendra Deo College of Pharmacy, Babhnan Gonda",
+  "url": "http://andc.ac.in/",
+  "image": "/images/work/013.webp",
+  "category": "higher"
+ },
+ {
+  "position": 14,
+  "name": "KMC NURSING & PARAMEDICAL INSTITUTE, MAHARAJGANJ, U.P.",
+  "url": "http://kmcnapi.ac.in/",
+  "image": "/images/work/014.webp",
+  "category": "higher"
+ },
+ {
+  "position": 15,
+  "name": "Vidya Bharti Ahil Bhartiya Shiksha Sansthan Gorkash Prant",
+  "url": "http://vbgp.in/",
+  "image": "/images/work/015.webp",
+  "category": "org"
+ },
+ {
+  "position": 16,
+  "name": "Little Sisters of St. Therese of Lisieux",
+  "url": "http://lstcongregation.com/",
+  "image": "/images/work/016.webp",
+  "category": "org"
+ },
+ {
+  "position": 17,
+  "name": "Ashutosh Shikshan Avam Seva Sansthan",
+  "url": "http://www.ashutoshsansthan.org/",
+  "image": "/images/work/017.webp",
+  "category": "org"
+ },
+ {
+  "position": 18,
+  "name": "Maharana Pratap Shiksha Parishad, Civil Lines, Gorakhpur",
+  "url": "http://mpspgkp.in/",
+  "image": "/images/work/018.webp",
+  "category": "org"
+ },
+ {
+  "position": 19,
+  "name": "Vidya Mandir Shikshan Sansthan",
+  "url": "http://www.vidyamandir-india.in/Index1.aspx",
+  "image": "/images/work/019.webp",
+  "category": "school"
+ },
+ {
+  "position": 20,
+  "name": "Guru Shri Gorakshnath College of Nursing",
+  "url": "https://www.gsgsn.in/",
+  "image": "/images/work/020.webp",
+  "category": "higher"
+ },
+ {
+  "position": 21,
+  "name": "Fatima Hospital Gorakhpur",
+  "url": "http://www.fatimahospitalgkp.com/",
+  "image": "/images/work/021.webp",
+  "category": "health"
+ },
+ {
+  "position": 22,
+  "name": "Little Flower School Chargawan, Gorakhpur",
+  "url": null,
+  "image": "/images/work/022.webp",
+  "category": "school"
+ },
+ {
+  "position": 23,
+  "name": "Devlopment Initiatives By Social Animation (DISA)",
+  "url": "http://cstdisa.org/",
+  "image": "/images/work/023.webp",
+  "category": "org"
+ },
+ {
+  "position": 24,
+  "name": "Metropolitan School Gorakhpur",
+  "url": "http://metropolitanschool.edu.in/",
+  "image": "/images/work/024.webp",
+  "category": "school"
+ },
+ {
+  "position": 25,
+  "name": "International Journal of Zoological Investigations",
+  "url": "http://ijzi.net/",
+  "image": "/images/work/025.webp",
+  "category": "org"
+ },
+ {
+  "position": 26,
+  "name": "Saraswati Vidya Mandir Public School Gorakhpur",
+  "url": "http://www.vidyamandir-india.in/SVMPSchool/Index.aspx",
+  "image": "/images/work/026.webp",
+  "category": "school"
+ },
+ {
+  "position": 27,
+  "name": "Digvijai Nath L.T. Training College",
+  "url": "https://dnlttcollege.edu.in/",
+  "image": "/images/work/027.webp",
+  "category": "higher"
+ },
+ {
+  "position": 28,
+  "name": "Adi Shakti Ma Pateshwari Public School",
+  "url": "http://asmpateshwarips.in/",
+  "image": "/images/work/028.webp",
+  "category": "school"
+ },
+ {
+  "position": 29,
+  "name": "Bapu Post Graduate College Pipiganj, Gorakhpur",
+  "url": "http://bpgcollege.edu.in/",
+  "image": "/images/work/029.webp",
+  "category": "higher"
+ },
+ {
+  "position": 30,
+  "name": "INTERNATIONAL JOURNAL OF BIOLOGICAL AND ENVIRONMENTAL INVESTIGATIONS",
+  "url": "http://ijbei.net/",
+  "image": "/images/work/030.webp",
+  "category": "org"
+ },
+ {
+  "position": 31,
+  "name": "Guru Sri Gorakhnath Blood Bank, Gorakhnath Mandir Campus Gorakhpur",
+  "url": "http://gorakhnathbloodbank.in/",
+  "image": "/images/work/031.webp",
+  "category": "health"
+ },
+ {
+  "position": 32,
+  "name": "SARAN PUBLICATIONS",
+  "url": "http://saranpublications.in/",
+  "image": "/images/work/032.webp",
+  "category": "org"
+ },
+ {
+  "position": 33,
+  "name": "GAURAV G AGRAWAL & CO.",
+  "url": "http://cagga.org/",
+  "image": "/images/work/033.webp",
+  "category": "business"
+ },
+ {
+  "position": 34,
+  "name": "Guru Shri Gorakshnath Chikitsalaya, Gorakhnath Mandir Campus, Gorakhpur",
+  "url": "http://www.gurugorakhnathchikitsalay.com/",
+  "image": "/images/work/034.webp",
+  "category": "health"
+ },
+ {
+  "position": 35,
+  "name": "4c gemological lab",
+  "url": "http://www.4cgemologicallab.com/",
+  "image": "/images/work/035.webp",
+  "category": "business"
+ },
+ {
+  "position": 36,
+  "name": "Maharana Pratap PG College, Jangle Dhusan, Gorakhpur",
+  "url": "http://mpm.edu.in/",
+  "image": "/images/work/036.webp",
+  "category": "higher"
+ },
+ {
+  "position": 37,
+  "name": "S.P.M. Public School Karim Nagar, Chargawan, Gorakhpur.",
+  "url": "http://spmpublicschool.ac.in/",
+  "image": "/images/work/037.webp",
+  "category": "school"
+ },
+ {
+  "position": 38,
+  "name": "Alakh Niranjan",
+  "url": "http://alakhniranjan.gorakhnathmandir.in/",
+  "image": "/images/work/038.webp",
+  "category": "public"
+ },
+ {
+  "position": 39,
+  "name": "Dr. Rammanohar Lohia Avadh University, Ayodhya, Uttar Pradesh",
+  "url": "http://rmlau.ac.in/",
+  "image": "/images/work/039.webp",
+  "category": "higher"
+ },
+ {
+  "position": 40,
+  "name": "Maharan Pratap Mahila Snatkhottar Mahavidyalaya, Ramduttpur, Gorakhpur",
+  "url": "http://mpmpgc.in/",
+  "image": "/images/work/040.webp",
+  "category": "higher"
+ },
+ {
+  "position": 41,
+  "name": "Mahant Yogi Adityanath Jee (C.M. Uttar Pradesh)",
+  "url": "http://yogiadityanath.in/",
+  "image": "/images/work/041.webp",
+  "category": "public"
+ },
+ {
+  "position": 42,
+  "name": "Guru Sri Gorakhnath Mandir, Gorakhpur U.P.",
+  "url": "http://www.gorakhnathmandir.in/",
+  "image": "/images/work/042.webp",
+  "category": "public"
+ },
+ {
+  "position": 43,
+  "name": "Akhilabhagya Post Graduate College Ranapar, Post: Bishunpura via Barahi, District: Gorakhpur",
+  "url": null,
+  "image": "/images/work/043.webp",
+  "category": "higher"
+ },
+ {
+  "position": 44,
+  "name": "Bhawani Prasad Pandey P.G. College Kareem Nagar, Chragawan, Gorakhpur",
+  "url": "http://www.bpppgcollege.ac.in/",
+  "image": "/images/work/044.webp",
+  "category": "higher"
+ },
+ {
+  "position": 45,
+  "name": "Er. P. K. Mall",
+  "url": null,
+  "image": "/images/work/045.webp",
+  "category": "business"
+ },
+ {
+  "position": 46,
+  "name": "Madan Mohan Malaviya University of Technology, Gorakhpur",
+  "url": "http://mmmut.ac.in/",
+  "image": "/images/work/046.webp",
+  "category": "higher"
+ },
+ {
+  "position": 47,
+  "name": "Celestial",
+  "url": null,
+  "image": "/images/work/047.webp",
+  "category": "business"
+ },
+ {
+  "position": 48,
+  "name": "Institute Of Technologies & Development, GIDA",
+  "url": null,
+  "image": "/images/work/048.webp",
+  "category": "higher"
+ },
+ {
+  "position": 49,
+  "name": "Institute Of Technology For Women Gorakhpur",
+  "url": null,
+  "image": "/images/work/049.webp",
+  "category": "higher"
+ },
+ {
+  "position": 50,
+  "name": "Kailash Institute Of Pharmacy & Management Gorakhpur",
+  "url": null,
+  "image": "/images/work/050.webp",
+  "category": "higher"
+ },
+ {
+  "position": 51,
+  "name": "Little Flower Province- CST Father",
+  "url": null,
+  "image": "/images/work/051.webp",
+  "category": "org"
+ },
+ {
+  "position": 52,
+  "name": "Little Flower School Dharampur",
+  "url": null,
+  "image": "/images/work/052.webp",
+  "category": "school"
+ },
+ {
+  "position": 53,
+  "name": "Ratna Memorial Public School (RAMPUS)",
+  "url": null,
+  "image": "/images/work/053.webp",
+  "category": "school"
+ },
+ {
+  "position": 54,
+  "name": "Swami Devanand PG College Math-Lar, Deoria",
+  "url": null,
+  "image": "/images/work/054.webp",
+  "category": "higher"
+ },
+ {
+  "position": 55,
+  "name": "Acharya Narendra Deo College Of Pharmacy, Babhnan Gorakhpur",
+  "url": null,
+  "image": "/images/work/055.webp",
+  "category": "higher"
+ },
+ {
+  "position": 56,
+  "name": "Almamater - The School, Maniram Gorakhpur",
+  "url": null,
+  "image": "/images/work/056.webp",
+  "category": "school"
+ },
+ {
+  "position": 57,
+  "name": "Dr. Ram Manohar Lohia Avadh University Faizabad",
+  "url": null,
+  "image": "/images/work/057.webp",
+  "category": "higher"
+ },
+ {
+  "position": 58,
+  "name": "Elite World Wide Education INC Canada",
+  "url": null,
+  "image": "/images/work/058.webp",
+  "category": "business"
+ },
+ {
+  "position": 59,
+  "name": "Prestige Intermediate College Deoria",
+  "url": null,
+  "image": "/images/work/059.webp",
+  "category": "school"
+ },
+ {
+  "position": 60,
+  "name": "Purvanchal Bank Gorakhpur",
+  "url": null,
+  "image": "/images/work/060.webp",
+  "category": "business"
+ },
+ {
+  "position": 61,
+  "name": "Purvanchal Gramin Seva Samiti (PGSS) Gorakhpur",
+  "url": null,
+  "image": "/images/work/061.webp",
+  "category": "org"
+ },
+ {
+  "position": 62,
+  "name": "Dr. Bhimrao Ambedkar Rajkiya Mahavidyalaya, Maharajganj",
+  "url": null,
+  "image": "/images/work/062.webp",
+  "category": "higher"
+ },
+ {
+  "position": 63,
+  "name": "Maharana Pratap Mahavidyalaya Jangal Dhusan Gorakhpur",
+  "url": null,
+  "image": "/images/work/063.webp",
+  "category": "higher"
+ },
+ {
+  "position": 64,
+  "name": "St. Basil's School Basti",
+  "url": null,
+  "image": "/images/work/064.webp",
+  "category": "school"
+ },
+ {
+  "position": 65,
+  "name": "St. Joseph College for Women, Gorakhpur",
+  "url": null,
+  "image": "/images/work/065.webp",
+  "category": "higher"
+ },
+ {
+  "position": 66,
+  "name": "Vastu - Your Future Says, Gorakhpur",
+  "url": null,
+  "image": "/images/work/066.webp",
+  "category": "business"
+ },
+ {
+  "position": 67,
+  "name": "Madan Mohan Malaviya Engineering College, Gorakhpur",
+  "url": null,
+  "image": "/images/work/067.webp",
+  "category": "higher"
+ },
+ {
+  "position": 68,
+  "name": "Aqua Energy, Gorakhpur",
+  "url": null,
+  "image": "/images/work/068.webp",
+  "category": "business"
+ },
+ {
+  "position": 69,
+  "name": "Buddha Institute Of Technologies, GIDA Gorakhpur",
+  "url": null,
+  "image": "/images/work/069.webp",
+  "category": "higher"
+ },
+ {
+  "position": 70,
+  "name": "Rakesh Upadhayay - International Bhojpuri Singer",
+  "url": null,
+  "image": "/images/work/070.webp",
+  "category": "business"
+ },
+ {
+  "position": 71,
+  "name": "Mahamanav Gautam Buddha Polytechnic, Khajani Gorakhpur",
+  "url": null,
+  "image": "/images/work/071.webp",
+  "category": "higher"
+ },
+ {
+  "position": 72,
+  "name": "O.P Jindal Institute Of Technology, Raigarh",
+  "url": null,
+  "image": "/images/work/072.webp",
+  "category": "higher"
+ },
+ {
+  "position": 73,
+  "name": "Param Pujya Yogi Aaditya Nath Ji Maharaj",
+  "url": null,
+  "image": "/images/work/073.webp",
+  "category": "public"
+ },
+ {
+  "position": 74,
+  "name": "Guru Shri Gorakhnath Chikitsalaya Gorakhpur",
+  "url": null,
+  "image": "/images/work/074.webp",
+  "category": "health"
+ },
+ {
+  "position": 75,
+  "name": "Amreesh Chandra, Director Cel. Pvt. Ltd.",
+  "url": null,
+  "image": "/images/work/075.webp",
+  "category": "business"
+ },
+ {
+  "position": 76,
+  "name": "Chandra Edu Links",
+  "url": null,
+  "image": "/images/work/076.webp",
+  "category": "business"
+ },
+ {
+  "position": 77,
+  "name": "British Quality System Institution",
+  "url": null,
+  "image": "/images/work/077.webp",
+  "category": "business"
+ },
+ {
+  "position": 78,
+  "name": "Rajkiya Engineering College, Azamgarh",
+  "url": null,
+  "image": "/images/work/078.webp",
+  "category": "higher"
+ },
+ {
+  "position": 79,
+  "name": "Rajkiya Engineering College,Sonbhadra",
+  "url": null,
+  "image": "/images/work/079.webp",
+  "category": "higher"
+ },
+ {
+  "position": 80,
+  "name": "ITM Group Of Institution, Maharajganj",
+  "url": null,
+  "image": "/images/work/080.webp",
+  "category": "higher"
+ },
+ {
+  "position": 81,
+  "name": "Institute Of Technology & Management, Maharajganj",
+  "url": null,
+  "image": "/images/work/081.webp",
+  "category": "higher"
+ },
+ {
+  "position": 82,
+  "name": "Bhartiya Itihas Sankalan Samiti, Goraksh Prant",
+  "url": null,
+  "image": "/images/work/082.webp",
+  "category": "org"
+ },
+ {
+  "position": 83,
+  "name": "Samrasta Kumbh Organized by Dr. Rammanohar Lohia Avadh University",
+  "url": null,
+  "image": "/images/work/083.webp",
+  "category": "public"
+ }
+]

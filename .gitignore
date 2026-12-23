@@ -1,0 +1,40 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# local preview data / working artifacts
+/.tmp-assets/
+/.playwright-mcp/
+*.tsbuildinfo
+
+# legacy ASP.NET site snapshot (kept for reference, not part of the Next.js app)
+/sts/
+
+# misc
+.DS_Store
+Thumbs.db
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env
+.env*.local
+.env.production
+
+# vercel
+.vercel
+
+# typescript
+next-env.d.ts
