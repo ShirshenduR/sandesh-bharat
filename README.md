@@ -1,4 +1,4 @@
-# Sandesh Tech Soft — Next.js frontend (static export)
+# Sandesh Tech Soft — Next.js frontend new
 
 The public website and admin panel for **sandeshbharat.com**, rebuilt as a Next.js 16 App Router frontend.
 It is fully static (`output: "export"`, HTML/CSS/JS emitted into `out/`) and has **no database or server runtime**.
@@ -143,5 +143,6 @@ Defined in `src/lib/site.ts` (`site.socials`), rendered in the footer and home-p
 - `next.config.ts` uses `output: "export"`, `trailingSlash: true`, `images: { unoptimized: true }`. Next's `redirects()` is not available in export mode — that is why redirects are generated post-build.
 - The app starts with no PostgreSQL/Drizzle/pg code and no `src/app/api` route handlers.
 - Old admin credentials do not exist in the frontend; authentication is whatever `/api/admin/auth/login` returns. Preview mode auth is intentionally open and never meant for production.
-#   s a n d e s h - b h a r a t  
+#   s a n d e s h - b h a r a t 
+ 
  
